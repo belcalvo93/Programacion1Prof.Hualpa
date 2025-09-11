@@ -46,19 +46,19 @@ alumnos = [
 ]
 
 # Crear la matriz como lista de listas: [índice, nombre]
-matriz_rupos = []
+matriz_grupos = []
 for i in range(len(alumnos)):
-    matriz_rupos.append([i, alumnos[i]])
+    matriz_grupos.append([i, alumnos[i]])
 
 # Mezclar la matriz de forma aleatoria
-random.shuffle(matriz_rupos)
+random.shuffle(matriz_grupos)
 
 # Mostrar la lista de alumnos desordenada con la nueva posición
 print("Posición\tAlumno")
-for pos, alumno in enumerate(matriz_rupos):
+for pos, alumno in enumerate(matriz_grupos):
     print(f"{pos}\t\t{alumno[1]}")
 
-# Si quieres también mostrar el índice original:
+# Mostrar el índice original:
 print("\nPosición Nueva\tÍndice Original\tAlumno")
-for pos, alumno in enumerate(matriz_rupos):
+for pos, alumno in enumerate(matriz_grupos):
     print(f"{pos}\t\t{alumno[0]}\t\t{alumno[1]}")
